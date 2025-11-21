@@ -1,0 +1,4 @@
+.env
+/data
+/brain_chroma_db
+/agent_memory
